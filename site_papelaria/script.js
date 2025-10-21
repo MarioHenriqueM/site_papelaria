@@ -11,15 +11,15 @@ const products = [
     },
     {
         id: 2,
-        name: 'Canetas & Lápis',
-        price: 3.50,
-        image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400&h=300&fit=crop'
+        name: 'Mochila',
+        price: 30.00,
+        image: 'images/mochila.jpg'
     },
     {
         id: 3,
-        name: 'Organizadores',
+        name: 'Capa de celular',
         price: 25.00,
-        image: 'https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=400&h=300&fit=crop'
+        image: 'images/capa_de_celular.jpg'
     }
 ];
 
